@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
-using Projeto_Bibliotec_MVC_tarde.Models;
+using Projeto_Bibliotec_MVC.Models;
 
-namespace Projeto_Bibliotec_MVC_tarde.Data;
+namespace Projeto_Bibliotec_MVC.Data;
 
 public partial class AppDbContext : DbContext
 {

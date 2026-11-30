@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Projeto_Bibliotec_MVC_tarde.Models;
+namespace Projeto_Bibliotec_MVC.Models;
 
 public partial class Favoritos
 {

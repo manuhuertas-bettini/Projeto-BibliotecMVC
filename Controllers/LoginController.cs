@@ -5,11 +5,11 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Projeto_Bibliotec_MVC_tarde.Data;
-using Projeto_Bibliotec_MVC_tarde.Models;
-using Projeto_Bibliotec_MVC_tarde.ViewModels;
+using Projeto_Bibliotec_MVC.Data;
+using Projeto_Bibliotec_MVC.Models;
+using Projeto_Bibliotec_MVC.ViewModels;
 
-namespace Projeto_Bibliotec_MVC_tarde.Controllers;
+namespace Projeto_Bibliotec_MVC.Controllers;
 
 public class LoginController : Controller
 {

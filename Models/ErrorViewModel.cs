@@ -1,4 +1,4 @@
-namespace Projeto_Bibliotec_MVC_tarde.Models;
+namespace Projeto_Bibliotec_MVC.Models;
 
 public class ErrorViewModel
 {

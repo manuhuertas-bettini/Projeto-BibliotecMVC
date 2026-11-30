@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Projeto_Bibliotec_MVC_tarde.Data;
-using Projeto_Bibliotec_MVC_tarde.Models;
+using Projeto_Bibliotec_MVC.Data;
+using Projeto_Bibliotec_MVC.Models;
 
-namespace Projeto_Bibliotec_MVC_tarde.Controllers;
+namespace Projeto_Bibliotec_MVC.Controllers;
 
 [Authorize(Roles = "Administrador, Aluno")]
 public class LivroController : Controller

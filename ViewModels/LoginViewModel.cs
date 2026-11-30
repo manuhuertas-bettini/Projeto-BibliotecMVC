@@ -1,8 +1,6 @@
-
 using System.ComponentModel.DataAnnotations;
 
-namespace Projeto_Bibliotec_MVC_tarde.ViewModels;
-
+namespace Projeto_Bibliotec_MVC.ViewModels;
 public class LoginViewModel
 {
     [Required(ErrorMessage = "Informe o e-mail")]

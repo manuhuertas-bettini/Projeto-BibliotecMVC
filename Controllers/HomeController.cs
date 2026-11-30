@@ -1,9 +1,9 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Projeto_Bibliotec_MVC_tarde.Models;
+using Projeto_Bibliotec_MVC.Models;
 
-namespace Projeto_Bibliotec_MVC_tarde.Controllers;
+namespace Projeto_Bibliotec_MVC.Controllers;
 
 public class HomeController : Controller
 {
