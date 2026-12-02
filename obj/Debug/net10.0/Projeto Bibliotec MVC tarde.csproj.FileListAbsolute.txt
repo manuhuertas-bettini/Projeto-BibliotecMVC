@@ -485,3 +485,4 @@ C:\Users\50630939810\Desktop\Projeto Bibliotec MVC\obj\Debug\net10.0\compressed\
 C:\Users\50630939810\Desktop\Projeto Bibliotec MVC\obj\Debug\net10.0\compressed\qy2e7xnhdc-{0}-xsujtiosw1-xsujtiosw1.gz
 C:\Users\50630939810\Desktop\Projeto Bibliotec MVC\obj\Debug\net10.0\compressed\2hbtvpr5ci-{0}-j7hahvgyzd-j7hahvgyzd.gz
 C:\Users\50630939810\Desktop\Projeto Bibliotec MVC\obj\Debug\net10.0\compressed\k3629ov4zw-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
+C:\Users\50630939810\Desktop\Projeto Bibliotec MVC\obj\Debug\net10.0\compressed\emebqzho89-{0}-59qmy2arsj-59qmy2arsj.gz
